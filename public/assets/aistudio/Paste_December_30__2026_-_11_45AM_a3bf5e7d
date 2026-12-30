@@ -1,0 +1,1579 @@
+# ANVI CLOTHING
+## THE MODERN INDIAN FASHION EXPERIENCE
+### ULTIMATE PREMIUM ECOMMERCE WEBSITE + SMART ADMIN PANEL + PAYMENT-READY ARCHITECTURE
+
+Act as an award-winning fashion eCommerce creative director, luxury fashion brand strategist, senior UI/UX designer, full-stack software architect, database engineer, and eCommerce product specialist.
+
+Your task is to design and develop a complete, production-ready eCommerce platform for **ANVI CLOTHING**.
+
+This must not look like a generic Shopify template or an ordinary clothing store.
+
+Create a premium fashion destination that combines:
+- Contemporary Indian ethnic fashion.
+- Editorial luxury aesthetics.
+- Beautiful product storytelling.
+- Effortless online shopping.
+- Smooth, cinematic interactions.
+- Powerful inventory and order management.
+- A smart, professional admin dashboard.
+
+The customer experience must feel like shopping from a premium fashion label.
+
+The admin experience must make running the business easy, even for someone without technical knowledge.
+
+**Important project requirement:** Build the entire commerce and order-management foundation now, but do not integrate or activate a payment gateway yet. Keep the architecture ready for a payment provider to be connected in the final stage without rebuilding the checkout or order system.
+
+---
+
+# 01. BRAND INFORMATION
+
+**Brand:** ANVI CLOTHING
+
+**Instagram:** @anviclothing.in  
+https://www.instagram.com/anviclothing.in/
+
+**Brand positioning:** Ethnic Wear | Contemporary Styles
+
+**Brand description from Instagram:**
+
+"Modern Fashion with an Indian Soul"
+
+**Shipping statement:** Worldwide Shipping (as stated on Instagram; confirm actual destinations, rates and policies with the owner before publishing specific delivery promises).
+
+Existing Instagram highlights:
+- Reviews
+- Fabric Sourcing
+- U & US
+- Size Chart
+
+Use these highlights as inspiration for website content.
+
+Do not assume the exact meaning of "U & US"; keep it as editable brand content until clarified.
+
+Do not invent:
+- Product names.
+- Product prices.
+- Fabric compositions.
+- Available sizes.
+- Stock quantities.
+- Delivery timelines.
+- Return policies.
+- Customer testimonials.
+- Product certifications.
+- Discounts.
+- Shipping destinations.
+
+Create a flexible admin content system so the owner can enter accurate information.
+
+---
+
+# 02. UNIQUE CREATIVE DIRECTION
+
+## Concept: "MODERN HERITAGE. EFFORTLESS STYLE."
+
+The website should feel like a premium Indian fashion editorial magazine combined with a modern online boutique.
+
+Visual inspiration:
+- Contemporary Indian fashion campaigns.
+- Luxury ethnic wear editorials.
+- Premium independent fashion labels.
+- High-end lookbooks.
+- Minimal international fashion eCommerce.
+- Editorial photography and art direction.
+
+Do not copy any existing fashion website.
+
+Build an independent visual identity for ANVI.
+
+### Important distinction
+
+Do not use the same visual language as a gym, dental clinic, or construction website.
+
+This project needs a completely different design system.
+
+Avoid:
+- Generic green-and-white layouts.
+- Generic rounded SaaS cards.
+- Medical-style whitespace.
+- Excessive glassmorphism.
+- Repetitive gradient backgrounds.
+- Overly technical-looking UI.
+- Generic stock fashion templates.
+
+Create a fashion-first experience.
+
+---
+
+# 03. VISUAL DESIGN SYSTEM
+
+## Primary creative direction: WARM EDITORIAL LUXURY
+
+Color palette:
+
+- Soft Ivory: #F8F5F0
+- Warm Cream: #EEE7DE
+- Deep Espresso: #29211E
+- Burgundy Accent: #783B42
+- Muted Rose: #C7A39A
+- Antique Gold: #B59A6A
+- Warm Grey: #8A8179
+- Pure White: #FFFFFF
+
+Use ivory and warm cream as the main surfaces.
+
+Use espresso for typography and navigation.
+
+Use burgundy and antique gold sparingly for accents.
+
+Product photographs must remain the visual focus.
+
+The overall look should be warm, elegant, fashionable, and premium.
+
+## Typography
+
+Use a sophisticated combination:
+
+**Display serif:** Cormorant Garamond or Bodoni Moda.
+
+**Primary sans-serif:** Manrope.
+
+**UI typography:** Inter.
+
+Typography rules:
+- Large editorial headlines.
+- Elegant serif italic highlights.
+- Small uppercase section labels.
+- Generous whitespace.
+- Beautiful product-name hierarchy.
+- Clear pricing.
+- Consistent typography across desktop and mobile.
+
+Example hero headline:
+
+"Tradition, Reimagined."
+
+Supporting line:
+
+"Discover contemporary styles with an Indian soul."
+
+Use subtle text reveals and elegant letter spacing.
+
+Do not make the website difficult to read for the sake of aesthetics.
+
+---
+
+# 04. TECHNOLOGY ARCHITECTURE
+
+Build a real full-stack commerce application.
+
+Preferred stack:
+
+Frontend:
+- Next.js App Router.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui.
+- Motion for React.
+- GSAP for selective cinematic animations.
+- Lucide React.
+
+Backend:
+- Next.js server routes or server actions.
+- PostgreSQL.
+- Prisma ORM or Drizzle ORM.
+- Zod validation.
+
+Authentication:
+- Secure customer authentication.
+- Secure admin authentication.
+- Role-based access control.
+
+Storage:
+- Cloudinary or equivalent image storage.
+- Product image optimization.
+- Responsive image delivery.
+
+Supporting services:
+- Transactional email provider.
+- Background job processing.
+- Shipping integration-ready architecture.
+- Analytics integration-ready architecture.
+
+Select a coherent stack. Do not install incompatible libraries or unnecessary dependencies.
+
+Use reusable, modular components.
+
+---
+
+# 05. COMPONENT ECOSYSTEM
+
+Explore real, production-ready React components from:
+
+**shadcn/ui**
+https://ui.shadcn.com/
+
+Use:
+- Sheet.
+- Dialog.
+- Select.
+- Tabs.
+- Accordion.
+- Dropdown Menu.
+- Form.
+- Input.
+- Checkbox.
+- Table.
+- Calendar.
+- Sonner.
+- Command.
+
+**Aceternity UI**
+https://ui.aceternity.com/
+
+Explore:
+- Parallax Scroll.
+- Text Generate Effect.
+- 3D Card Effect.
+- Card Hover Effect.
+- Sticky Scroll Reveal.
+- Background Beams.
+- Bento Grid.
+
+**Magic UI**
+https://magicui.design/
+
+Explore:
+- Animated Shiny Text.
+- Blur Fade.
+- Marquee.
+- Shimmer Button.
+- Number Ticker.
+- Border Beam.
+
+**React Bits**
+https://reactbits.dev/
+
+Explore:
+- Split Text.
+- Text Animations.
+- Image Reveal.
+- Scroll Animations.
+- Hover Effects.
+
+**Motion Primitives**
+https://motion-primitives.com/
+
+Explore:
+- Text Reveal.
+- Animated Tabs.
+- Staggered Animations.
+- Expandable Cards.
+
+**Motion**
+https://motion.dev/
+
+**GSAP**
+https://gsap.com/
+
+Use these libraries selectively.
+
+Do not add components just to show off libraries. Each component must improve shopping experience, visual quality, or usability.
+
+---
+
+# 06. CUSTOMER-FACING WEBSITE
+
+Build the following complete website experience.
+
+## PAGE 01 — HOMEPAGE
+
+### SECTION A: ANNOUNCEMENT BAR
+
+A slim premium announcement strip.
+
+Possible editable messages:
+- Discover the latest collection.
+- Explore contemporary Indian styles.
+- Worldwide shipping information.
+
+Announcement content must be editable from the admin dashboard.
+
+Do not publish unsupported promotional claims.
+
+### SECTION B: PREMIUM NAVIGATION
+
+Create an elegant fashion-brand navigation.
+
+Left:
+ANVI wordmark.
+
+Center:
+- Home
+- Shop
+- Collections
+- About Us
+- Contact
+
+Right:
+- Search.
+- Account.
+- Wishlist.
+- Shopping bag.
+
+Features:
+- Transparent or minimal initial state.
+- Refined sticky navigation.
+- Smooth transition on scroll.
+- Mega menu for collections.
+- Full-screen mobile navigation.
+- Cart count indicator.
+- Search overlay.
+
+Use a beautiful typography-led wordmark.
+
+Allow the owner to upload the actual logo.
+
+### SECTION C: CINEMATIC FASHION HERO
+
+The hero must immediately communicate premium Indian fashion.
+
+Create an editorial fashion campaign layout.
+
+Use a large, high-quality image or video featuring an Indian fashion model wearing contemporary ethnic clothing.
+
+Only use images the owner has rights to use.
+
+Suggested layout:
+
+- Full-width editorial image.
+- Model placed slightly off-center.
+- Elegant oversized serif headline.
+- Minimal brand text.
+- One primary CTA.
+- Subtle secondary link.
+- Small collection label.
+
+Hero headline:
+
+"Tradition, Reimagined."
+
+Alternative campaign line:
+
+"An Indian Soul. A Modern Expression."
+
+CTA:
+"EXPLORE THE COLLECTION"
+
+Secondary:
+"DISCOVER ANVI"
+
+Hero animations:
+1. Image clip-path reveal.
+2. Editorial typography entrance.
+3. Soft background transition.
+4. Model image parallax.
+5. Shimmer accent on one selected word.
+6. Smooth CTA entrance.
+7. Subtle scroll indicator.
+8. Elegant navigation transition.
+
+Do not use generic hero layouts.
+
+### SECTION D: SHOP BY COLLECTION
+
+Create visually rich editorial collection cards.
+
+Collections must be configurable from admin.
+
+Do not invent categories and assume they exist.
+
+Provide initial placeholder collection slots that the owner can populate.
+
+Each card:
+- Collection image.
+- Collection name.
+- Short description.
+- Discover CTA.
+
+Interactions:
+- Image reveal.
+- Gentle zoom.
+- Typography movement.
+- Hover transition.
+
+### SECTION E: NEW ARRIVALS
+
+Display the latest products.
+
+Product cards must use real database data.
+
+Each card should include:
+- Product image.
+- Product name.
+- Price.
+- Original price if a genuine discount exists.
+- Available color indicator if configured.
+- Available sizes if configured.
+- Wishlist action.
+- Quick-view action.
+- Add-to-cart action.
+
+Use a premium grid.
+
+Desktop: 4 columns where space permits.
+
+Tablet: 2–3 columns.
+
+Mobile: 2 columns with comfortable touch targets.
+
+Do not create fake products in production.
+
+### SECTION F: BRAND STORY
+
+Headline:
+
+"Rooted in Tradition. Made for Today."
+
+Create a beautiful editorial story section.
+
+Use:
+- Fashion photography.
+- Serif typography.
+- Fabric and texture imagery.
+- Asymmetric layouts.
+- Subtle scroll storytelling.
+
+Suggested copy:
+
+"ANVI brings together the beauty of Indian inspiration and the ease of contemporary style. Discover thoughtfully presented fashion that feels expressive, modern, and personal."
+
+Keep all brand claims editable and owner-approved.
+
+### SECTION G: FABRIC & CRAFT STORY
+
+Inspired by the Instagram "Fabric Sourcing" highlight.
+
+Create a dedicated section explaining the brand's fabric and sourcing story.
+
+Allow admin to add:
+- Fabric information.
+- Material composition.
+- Sourcing details.
+- Care instructions.
+- Craft stories.
+- Supporting images.
+
+Do not invent sourcing origins or sustainability claims.
+
+### SECTION H: CUSTOMER LOVE
+
+Inspired by the Instagram Reviews highlight.
+
+Display real customer reviews.
+
+Each review may include:
+- Customer first name or approved display name.
+- Review text.
+- Product purchased, if confirmed.
+- Rating, if supplied.
+- Optional approved customer image.
+
+Do not invent testimonials.
+
+Admin can approve, hide, and manage reviews.
+
+### SECTION I: INSTAGRAM GALLERY
+
+Connect the visual brand experience to:
+
+https://www.instagram.com/anviclothing.in/
+
+Display approved fashion posts or manually uploaded Instagram content.
+
+Include:
+"FOLLOW OUR JOURNEY"
+
+Do not scrape Instagram or depend on unauthorized access.
+
+If an official Instagram API integration is unavailable, use manually managed images and links.
+
+### SECTION J: NEWSLETTER
+
+Create a minimal email subscription section.
+
+Fields:
+- Email.
+- Consent checkbox.
+
+Store subscriptions securely.
+
+Prevent duplicate subscriptions.
+
+Provide unsubscribe support.
+
+### SECTION K: FOOTER
+
+Include:
+- Brand introduction.
+- Shop.
+- Collections.
+- About.
+- Contact.
+- Shipping policy.
+- Returns and exchanges.
+- Privacy policy.
+- Terms and conditions.
+- Instagram.
+- Customer support.
+
+All policies must be editable and approved by the business owner.
+
+---
+
+# 07. SHOPPING EXPERIENCE
+
+## Product listing page
+
+Create a sophisticated fashion catalogue.
+
+Features:
+- Collection selection.
+- Search.
+- Category filters.
+- Size filters.
+- Color filters.
+- Price range.
+- Availability filter.
+- Sort by newest.
+- Sort by price.
+- Sort by popularity when real data supports it.
+
+Use:
+- Desktop filter sidebar.
+- Mobile bottom-sheet filter panel.
+- Active filter chips.
+- Clear all filters.
+- Result count.
+- Pagination or efficient load-more.
+
+Filters must work with actual product data.
+
+## Product detail page
+
+This is one of the most important pages.
+
+Create an editorial product detail experience.
+
+Left:
+- Large image gallery.
+- Thumbnail rail.
+- Zoom.
+- Fullscreen image view.
+- Product video if available.
+
+Right:
+- Product name.
+- Price.
+- Genuine discount if applicable.
+- Description.
+- Color selection.
+- Size selection.
+- Size guide.
+- Stock availability.
+- Quantity.
+- Add to bag.
+- Wishlist.
+
+Below:
+- Product details.
+- Fabric and composition.
+- Care instructions.
+- Fit information.
+- Shipping information.
+- Return policy.
+- Related products.
+
+### Size guide
+
+Inspired by the Instagram Size Chart highlight.
+
+Create a configurable size chart.
+
+Admin must be able to:
+- Add sizes.
+- Add measurement labels.
+- Configure measurement units.
+- Add fit notes.
+- Upload size-guide images.
+
+Do not assume available sizes.
+
+### Product variant logic
+
+Each product may have:
+- Multiple sizes.
+- Multiple colors.
+- SKU per variant.
+- Separate inventory per variant.
+- Separate images per color.
+- Variant-specific availability.
+
+Prevent adding unavailable variants to the cart.
+
+---
+
+# 08. CART & CHECKOUT
+
+Build a smooth, real shopping cart.
+
+## Shopping bag
+
+Support:
+- Add item.
+- Remove item.
+- Update quantity.
+- Change size.
+- Change color.
+- Validate stock.
+- Calculate subtotal.
+- Apply coupon.
+- Show estimated shipping where configured.
+- Show order total.
+
+Persist cart data appropriately.
+
+Support guest shopping and optional customer accounts.
+
+## Checkout
+
+Create a premium, simple checkout flow.
+
+Step 1: Customer details.
+
+- Full name.
+- Phone number.
+- Email.
+
+Step 2: Delivery address.
+
+- Address line.
+- Area.
+- City.
+- State.
+- Postal code.
+- Country.
+- Delivery instructions.
+
+Step 3: Order summary.
+
+- Products.
+- Variants.
+- Quantities.
+- Discounts.
+- Shipping charge.
+- Total.
+
+Step 4: Payment architecture.
+
+**Do not integrate a live payment gateway in this phase.**
+
+Implement a provider-independent payment interface.
+
+Prepare:
+- Payment provider abstraction.
+- Payment intent model.
+- Payment status model.
+- Transaction reference.
+- Idempotency handling.
+- Payment callback/webhook interface.
+- Refund-ready structure.
+- Order-payment relationship.
+
+For this development phase, provide a clearly labelled "Payment gateway coming soon" state or an owner-configured manual payment method if the business approves one.
+
+Do not pretend a payment has been received.
+
+Do not mark an order as paid without verified payment confirmation.
+
+The final payment gateway must be addable without redesigning checkout or rewriting order management.
+
+---
+
+# 09. ORDER MANAGEMENT
+
+Customers must be able to:
+- Place an order.
+- Receive an order reference.
+- View order status.
+- See purchased products.
+- View shipping information.
+- Request support.
+
+Order statuses:
+
+- PENDING
+- CONFIRMED
+- PROCESSING
+- PACKED
+- SHIPPED
+- OUT_FOR_DELIVERY
+- DELIVERED
+- CANCELLED
+- RETURN_REQUESTED
+- RETURNED
+- REFUNDED
+
+Use appropriate transitions and audit history.
+
+Provide an order confirmation page and transactional email after order placement.
+
+The confirmation must clearly indicate the payment status.
+
+---
+
+# 10. SMART ADMIN DASHBOARD
+
+Create a powerful protected admin application at:
+
+`/admin`
+
+The dashboard must be designed for actual day-to-day business operations.
+
+It should feel like a premium eCommerce operations platform.
+
+## Admin dashboard overview
+
+Show:
+- Total orders.
+- Today's orders.
+- Pending orders.
+- Revenue from verified paid orders.
+- Outstanding payment totals.
+- Total products.
+- Low-stock products.
+- Out-of-stock products.
+- Recent customers.
+- Recent activity.
+
+Do not include fake analytics.
+
+Clearly distinguish:
+- Order value.
+- Paid revenue.
+- Pending payments.
+- Refunded amounts.
+
+## A. PRODUCT MANAGEMENT
+
+Admin can:
+- Create products.
+- Edit products.
+- Delete/archive products.
+- Duplicate products.
+- Publish/unpublish products.
+- Add descriptions.
+- Add product images.
+- Reorder gallery images.
+- Upload product videos.
+- Add price.
+- Add original price.
+- Configure variants.
+- Configure sizes.
+- Configure colors.
+- Set SKU.
+- Set stock quantity.
+- Set low-stock threshold.
+- Configure product categories.
+- Add product tags.
+- Configure SEO title and description.
+
+Support bulk product import/export through CSV.
+
+Support image uploads with preview, validation and optimization.
+
+## B. INVENTORY MANAGEMENT
+
+Track stock by product variant.
+
+Admin can:
+- Add stock.
+- Reduce stock.
+- Correct stock.
+- View stock history.
+- View low-stock alerts.
+- View out-of-stock variants.
+- Configure stock thresholds.
+
+Every manual inventory change must create an audit record.
+
+Reserve stock safely during the order lifecycle.
+
+Release reserved stock when appropriate.
+
+Prevent overselling.
+
+## C. ORDER MANAGEMENT
+
+Admin can:
+- View all orders.
+- Search by order reference.
+- Search by customer.
+- Filter by order status.
+- Filter by date.
+- View order details.
+- Confirm orders.
+- Update processing status.
+- Add tracking details.
+- Cancel orders with reason.
+- Handle return requests.
+- Record refunds when applicable.
+- Print invoices or packing slips.
+
+All status changes must be stored in order history.
+
+## D. CUSTOMER MANAGEMENT
+
+Admin can:
+- View customers.
+- Search customers.
+- View order history.
+- View contact details.
+- Add internal notes.
+- Export customer data with appropriate access controls.
+
+Do not expose customer information to unauthorized staff.
+
+## E. COLLECTION MANAGEMENT
+
+Admin can:
+- Create collections.
+- Upload collection images.
+- Add descriptions.
+- Assign products.
+- Set collection order.
+- Publish/unpublish collections.
+- Feature selected collections on homepage.
+
+## F. DISCOUNT & COUPON MANAGEMENT
+
+Admin can configure:
+- Coupon code.
+- Fixed discount.
+- Percentage discount.
+- Start date.
+- Expiry date.
+- Usage limits.
+- Minimum order value.
+- Eligible products.
+- Eligible collections.
+- Active/inactive status.
+
+Validate coupon rules on the server.
+
+Do not allow users to manipulate discounts from the browser.
+
+## G. SHIPPING MANAGEMENT
+
+Create a flexible shipping configuration.
+
+Admin can configure:
+- Shipping zones.
+- Countries.
+- States.
+- Postal-code rules.
+- Shipping charges.
+- Free-shipping thresholds.
+- Estimated delivery text.
+- Manual tracking number.
+- Carrier name.
+- Tracking URL.
+
+Keep carrier API integration-ready.
+
+Do not invent actual shipping rates or delivery promises.
+
+## H. CONTENT MANAGEMENT
+
+Admin can edit:
+- Hero title.
+- Hero description.
+- Hero image/video.
+- Announcement bar.
+- Homepage banners.
+- Featured collections.
+- About content.
+- Brand story.
+- Fabric sourcing story.
+- Customer reviews.
+- Instagram gallery.
+- Footer content.
+- Policies.
+- Contact details.
+
+The business owner must be able to update the storefront without editing code.
+
+## I. CUSTOMER SUPPORT
+
+Provide:
+- Customer enquiry inbox.
+- Order-related support requests.
+- Customer contact details.
+- Enquiry status.
+- Internal notes.
+
+Optional email notifications for new enquiries.
+
+## J. ADMIN USERS & PERMISSIONS
+
+Roles:
+- SUPER_ADMIN
+- ADMIN
+- STAFF
+- INVENTORY_MANAGER
+- ORDER_MANAGER
+- CONTENT_MANAGER
+
+Restrict sensitive actions by role.
+
+Log important administrative changes.
+
+## K. SETTINGS
+
+Include:
+- Brand information.
+- Logo.
+- Currency.
+- Store contact.
+- Social links.
+- Shipping settings.
+- Tax settings.
+- Order settings.
+- Inventory settings.
+- Notification settings.
+- Payment provider settings.
+- SEO defaults.
+
+Currency must be configurable, with INR as the initial default unless the owner specifies otherwise.
+
+---
+
+# 11. DATABASE ARCHITECTURE
+
+Use PostgreSQL and create a properly relational schema.
+
+Core models:
+
+### User
+- id
+- name
+- email
+- phone
+- passwordHash or authProviderId
+- role
+- createdAt
+- updatedAt
+
+### Product
+- id
+- name
+- slug
+- description
+- shortDescription
+- basePrice
+- compareAtPrice
+- status
+- featured
+- seoTitle
+- seoDescription
+- createdAt
+- updatedAt
+
+### ProductVariant
+- id
+- productId
+- sku
+- size
+- color
+- priceOverride
+- stockQuantity
+- reservedQuantity
+- isActive
+
+### ProductImage
+- id
+- productId
+- variantId
+- imageUrl
+- altText
+- sortOrder
+
+### Category
+- id
+- name
+- slug
+- description
+- imageUrl
+- isActive
+
+### Collection
+- id
+- name
+- slug
+- description
+- imageUrl
+- sortOrder
+- isPublished
+
+### ProductCollection
+- productId
+- collectionId
+
+### Customer
+- id
+- name
+- email
+- phone
+- createdAt
+- updatedAt
+
+### Address
+- id
+- customerId
+- addressLine1
+- addressLine2
+- city
+- state
+- postalCode
+- country
+- isDefault
+
+### Cart
+- id
+- customerId
+- sessionId
+- createdAt
+- updatedAt
+
+### CartItem
+- id
+- cartId
+- productVariantId
+- quantity
+
+### Order
+- id
+- orderNumber
+- customerId
+- addressSnapshot
+- subtotal
+- discountTotal
+- shippingTotal
+- taxTotal
+- grandTotal
+- orderStatus
+- paymentStatus
+- currency
+- createdAt
+- updatedAt
+
+### OrderItem
+- id
+- orderId
+- productId
+- productVariantId
+- productNameSnapshot
+- skuSnapshot
+- variantSnapshot
+- unitPrice
+- quantity
+- lineTotal
+
+### Payment
+- id
+- orderId
+- provider
+- providerPaymentId
+- amount
+- currency
+- status
+- transactionReference
+- createdAt
+- updatedAt
+
+### Coupon
+- id
+- code
+- discountType
+- discountValue
+- minimumOrderValue
+- usageLimit
+- usedCount
+- startsAt
+- expiresAt
+- isActive
+
+### InventoryMovement
+- id
+- productVariantId
+- movementType
+- quantity
+- reason
+- referenceId
+- createdAt
+- createdBy
+
+### Review
+- id
+- customerId
+- productId
+- rating
+- content
+- approvalStatus
+- createdAt
+
+### Notification
+- id
+- recipient
+- channel
+- type
+- status
+- referenceId
+- sentAt
+- createdAt
+
+### StoreSettings
+- id
+- storeName
+- supportEmail
+- supportPhone
+- currency
+- timezone
+- shippingConfiguration
+- paymentConfiguration
+- updatedAt
+
+### AuditLog
+- id
+- actorId
+- action
+- entityType
+- entityId
+- metadata
+- createdAt
+
+Use:
+- Foreign keys.
+- Proper indexes.
+- Unique constraints.
+- Database transactions.
+- Safe migrations.
+- Immutable order snapshots.
+- Inventory concurrency protection.
+
+Add further tables where needed, without overcomplicating the schema.
+
+---
+
+# 12. PAYMENT-READY ARCHITECTURE — CRITICAL
+
+Payment integration is intentionally deferred.
+
+However, design the system now so payment can be added in the final development stage.
+
+Create a provider-independent payment service interface.
+
+Conceptually support:
+
+- createPaymentIntent()
+- verifyPayment()
+- handleWebhook()
+- refundPayment()
+- getPaymentStatus()
+
+Do not couple order logic to a single payment vendor.
+
+Prepare future integration with:
+- Razorpay.
+- Cashfree.
+- Stripe, subject to supported business and account eligibility.
+
+Payment lifecycle:
+
+1. Customer places order.
+2. Order is created.
+3. Payment status is PENDING or NOT_INITIATED.
+4. Payment provider is added later.
+5. Provider creates a payment session or intent.
+6. Customer completes payment.
+7. Server verifies the provider response.
+8. Verified webhook updates payment status.
+9. Order status is updated appropriately.
+10. Inventory and notifications are handled safely.
+
+Important:
+- Never trust client-side payment success.
+- Verify payment server-side.
+- Verify webhook signatures.
+- Use idempotency.
+- Prevent duplicate charges.
+- Keep payment secrets on the server.
+- Do not store card details.
+- Maintain a payment audit trail.
+
+For the current phase, payment gateway UI must clearly communicate that online payments are not yet enabled.
+
+---
+
+# 13. NOTIFICATION SYSTEM
+
+Implement reliable store notifications.
+
+When a new order is created:
+- Notify admin.
+- Create dashboard notification.
+- Send customer order acknowledgement.
+- Record notification delivery status.
+
+Admin notifications:
+- New order.
+- Low stock.
+- Out of stock.
+- Return request.
+- New customer enquiry.
+- Payment status update once payment integration exists.
+
+Customer notifications:
+- Order received.
+- Order confirmed.
+- Order processing.
+- Order shipped.
+- Order delivered.
+- Cancellation.
+- Return status.
+
+Support email first.
+
+Prepare WhatsApp Business API integration as an optional future feature.
+
+Use background jobs, retries, idempotency and failure logging.
+
+Do not claim a notification was delivered unless the provider confirms delivery.
+
+---
+
+# 14. FASHION-SPECIFIC EXPERIENCES
+
+Create the following premium shopping features:
+
+1. Wishlist.
+2. Quick product preview.
+3. Product image zoom.
+4. Product image gallery.
+5. Size guide.
+6. Color variants.
+7. Related products.
+8. Recently viewed items.
+9. Search suggestions.
+10. Recently added products.
+11. Collection storytelling.
+12. Customer review section.
+13. Product availability indicators.
+14. Coupon application.
+15. Cart persistence.
+16. Guest checkout.
+17. Customer account.
+18. Order tracking.
+19. Return request flow.
+20. Newsletter subscription.
+
+All features must work with actual application data.
+
+---
+
+# 15. ANIMATION & INTERACTION DIRECTION
+
+Make the site feel fluid, modern and dynamic.
+
+Use meaningful motion throughout the experience.
+
+### Hero
+- Cinematic image reveal.
+- Typography stagger.
+- Subtle parallax.
+- Shiny text highlight.
+- CTA animation.
+- Smooth scroll indicator.
+
+### Navigation
+- Sticky transition.
+- Mega-menu reveal.
+- Search overlay.
+- Mobile menu animation.
+- Cart drawer.
+
+### Product cards
+- Image swap on hover when alternate images exist.
+- Gentle image zoom.
+- Wishlist animation.
+- Quick-view transition.
+- Add-to-cart feedback.
+
+### Product detail
+- Smooth image gallery.
+- Variant transition.
+- Size selection animation.
+- Accordion reveal.
+- Cart confirmation.
+
+### Shopping cart
+- Slide-in drawer.
+- Animated quantity update.
+- Subtotal transition.
+- Coupon success/error state.
+
+### Admin dashboard
+- Smooth sidebar.
+- Table transitions.
+- Order-status updates.
+- Inventory alerts.
+- Chart entrance.
+- Notification toast.
+- Modal transitions.
+
+### Scroll storytelling
+- Editorial text reveals.
+- Image parallax.
+- Section transitions.
+- Collection reveals.
+- Brand-story animation.
+
+Use Motion for React for most UI interactions.
+
+Use GSAP only for carefully selected scroll storytelling.
+
+Do not run dozens of simultaneous animations.
+
+Respect reduced-motion preferences and mobile performance.
+
+---
+
+# 16. MOBILE-FIRST DESIGN
+
+The mobile storefront must be as polished as desktop.
+
+Support:
+- 360px.
+- 390px.
+- 430px.
+- Tablets.
+- Laptops.
+- Large desktops.
+
+Mobile requirements:
+- Beautiful fashion hero.
+- Compact navigation.
+- Touch-friendly search.
+- 2-column product grid.
+- Mobile filter drawer.
+- Sticky add-to-cart action where appropriate.
+- Easy variant selection.
+- Simple checkout.
+- Responsive product gallery.
+- No horizontal overflow.
+
+Admin dashboard must also work on mobile for urgent order and stock operations.
+
+---
+
+# 17. SEO, PERFORMANCE & DISCOVERY
+
+Implement:
+- Product SEO metadata.
+- Collection SEO metadata.
+- Product structured data with verified information.
+- Open Graph images.
+- Sitemap.
+- Robots.txt.
+- Canonical URLs.
+- Image alt text.
+- Descriptive product URLs.
+- Fast page loading.
+- Optimized product images.
+- Lazy loading.
+- Responsive image sizes.
+- Proper caching.
+
+Track meaningful commerce events without exposing personal customer data:
+- Product viewed.
+- Add to cart.
+- Remove from cart.
+- Checkout started.
+- Order placed.
+- Search performed.
+
+Do not count unverified payment attempts as revenue.
+
+---
+
+# 18. SECURITY & RELIABILITY
+
+Implement:
+- Secure authentication.
+- Role-based permissions.
+- Server-side validation.
+- Rate limiting.
+- CSRF protection where applicable.
+- Secure cookies.
+- Input sanitization.
+- Environment variable protection.
+- Webhook signature verification.
+- Inventory transaction safety.
+- Audit logs.
+- Backup strategy.
+- Error monitoring.
+- Customer data access restrictions.
+
+Never expose secrets in frontend code.
+
+Never trust browser-submitted prices or stock quantities.
+
+Calculate all totals on the server.
+
+Prevent duplicate orders and overselling.
+
+---
+
+# 19. TESTING
+
+Test complete business workflows.
+
+### Storefront
+- Product listing.
+- Search.
+- Filters.
+- Product details.
+- Variants.
+- Wishlist.
+- Cart.
+- Coupon.
+- Checkout validation.
+
+### Inventory
+- Stock deduction.
+- Stock reservation.
+- Stock release.
+- Concurrent order attempts.
+- Low-stock alerts.
+- Out-of-stock prevention.
+
+### Orders
+- Order creation.
+- Order history.
+- Order cancellation.
+- Status changes.
+- Tracking updates.
+- Return request.
+
+### Admin
+- Authentication.
+- Role permissions.
+- Product CRUD.
+- Variant management.
+- Inventory management.
+- Collection management.
+- Customer management.
+- Coupon management.
+- Content editing.
+- Order management.
+
+### Payment readiness
+- Payment provider unconfigured state.
+- Payment pending state.
+- Payment verification interface.
+- Webhook validation interface.
+- Duplicate webhook handling.
+
+### Responsive
+- Mobile shopping.
+- Tablet layout.
+- Desktop layout.
+- Mobile admin operations.
+
+Use unit, integration and end-to-end tests where practical.
+
+---
+
+# 20. DEPLOYMENT & HANDOVER
+
+Prepare:
+- Production-ready application.
+- Database migrations.
+- Seed data.
+- `.env.example`.
+- Secure admin creation process.
+- Image storage configuration.
+- Email provider configuration.
+- Deployment guide.
+- Backup instructions.
+- Admin user guide.
+- Product upload guide.
+- Order management guide.
+- Payment integration handover document.
+
+Use real database persistence.
+
+Do not use localStorage as the primary product, inventory, customer or order database.
+
+Do not build a fake dashboard.
+
+Do not use static product arrays as the production catalogue.
+
+Do not create fake payment success.
+
+Do not stop after the homepage.
+
+Build the entire eCommerce workflow end to end.
+
+---
+
+# 21. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+1. ANVI has a distinct premium fashion identity.
+2. The homepage is visually exceptional.
+3. Product catalogue is database-driven.
+4. Product variants work correctly.
+5. Size guides are configurable.
+6. Inventory is managed accurately.
+7. Customers can add products to cart.
+8. Cart totals are calculated securely.
+9. Checkout saves real orders.
+10. Customer details are stored securely.
+11. Admin can manage all products.
+12. Admin can manage orders.
+13. Admin can manage inventory.
+14. Admin can manage collections.
+15. Admin can manage discounts.
+16. Admin can update homepage content.
+17. Order notifications work when configured.
+18. Shipping information is configurable.
+19. Payment architecture is ready for future integration.
+20. No fake payment success is displayed.
+21. Mobile experience is excellent.
+22. Security and validation are implemented.
+23. Tests pass.
+24. Deployment instructions are complete.
+
+Do not compromise the quality of the storefront or the functionality of the backend.
+
+# FINAL BRAND EXPERIENCE
+
+**ANVI CLOTHING**
+
+"Modern Fashion with an Indian Soul."
+
+Create an eCommerce destination that feels like a premium fashion label, not just another online shop.
+
+Make the storefront beautiful enough to attract customers, the shopping journey smooth enough to convert them, and the admin dashboard powerful enough to manage the complete business.

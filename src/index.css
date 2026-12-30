@@ -1,0 +1,221 @@
+@import "tailwindcss";
+
+@theme {
+  --color-anvi-red: #A61C28;
+  --color-anvi-red-deep: #7E131D;
+  --color-anvi-red-bright: #C12735;
+  --color-anvi-cream: #FBF7F1;
+  --color-anvi-ivory: #F8F3EB;
+  --color-anvi-parchment: #F0E6D8;
+  --color-anvi-sand: #E3D5C3;
+  --color-anvi-maroon: #2B1417;
+  --color-anvi-espresso: #3D2225;
+  --color-anvi-ink: #4A3537;
+  --color-anvi-muted: #7C6668;
+  --color-anvi-gold: #C49B56;
+  --color-ivory: #FBF7F1;
+  --color-cream: #F0E6D8;
+  --color-cream-dark: #E3D5C3;
+  --color-espresso: #2B1417;
+  --color-espresso-soft: #4A3537;
+  --color-burgundy: #A61C28;
+  --color-burgundy-dark: #7E131D;
+  --color-rose: #D4A49E;
+  --color-gold: #C49B56;
+  --color-warmgrey: #7C6668;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FBF7F1;
+    color: #2B1417;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #FBF7F1;
+    color: #2B1417;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #A61C28;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crimson-to-gold editorial shimmer */
+@keyframes anvi-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.anvi-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #7E131D 0%,
+    #A61C28 30%,
+    #C49B56 50%,
+    #A61C28 70%,
+    #7E131D 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: anvi-shimmer 6s ease-in-out infinite;
+}
+
+/* Infinite seamless marquee */
+@keyframes anvi-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.anvi-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: anvi-marquee 28s linear infinite;
+}
+
+.anvi-marquee-wrap:hover .anvi-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Continuous Instagram reels lookbook strip */
+@keyframes anvi-reels-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.anvi-reels-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: anvi-reels-scroll 40s linear infinite;
+}
+
+.anvi-reels-wrap:hover .anvi-reels-track {
+  animation-play-state: paused;
+}
+
+/* Smooth rotating circular seal text ring */
+@keyframes anvi-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.anvi-spin-slow {
+  animation: anvi-spin-slow 22s linear infinite;
+}
+
+/* Gentle floating idle motion for hero arches & badges */
+@keyframes anvi-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes anvi-float-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 8px, 0);
+  }
+}
+
+.anvi-float {
+  animation: anvi-float 5.5s ease-in-out infinite;
+}
+
+.anvi-float-alt {
+  animation: anvi-float-alt 6.5s ease-in-out infinite;
+}
+
+/* Subtle decorative Indian arch frame */
+.anvi-arch {
+  border-radius: 9999px 9999px 12px 12px;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .anvi-shimmer-text {
+    animation: none;
+    background: none;
+    -webkit-text-fill-color: #A61C28;
+  }
+  .anvi-marquee-track,
+  .anvi-reels-track,
+  .anvi-spin-slow,
+  .anvi-float,
+  .anvi-float-alt {
+    animation: none !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+
+/* Refined warm scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #FBF7F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C1B2;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A61C28;
+}

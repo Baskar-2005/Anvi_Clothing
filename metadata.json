@@ -1,0 +1,6 @@
+{
+  "name": "ANVI Clothing",
+  "description": "Modern Fashion with an Indian Soul — Contemporary Indian ethnic wear boutique, editorial shopping experience, inventory management, and payment-ready admin platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
